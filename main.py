@@ -351,7 +351,6 @@ def make_state():
         "molar mass",
         0.0,
         [],
-        False,
         '',
         0.0,
         0.0,
@@ -470,7 +469,7 @@ print("All unit tests passed!")
 
 
 
-start_server(State("molar mass", 0.0, [], False, '', 0.0, 0.0, 0.0, 0.0, 0.0, 0.0))
+start_server(State("molar mass", 0.0, [], '', 0.0, 0.0, 0.0, 0.0, 0.0, 0.0))
 
 
 
