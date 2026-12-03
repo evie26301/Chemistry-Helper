@@ -464,9 +464,9 @@ set_website_title("Chemistry-Helper")
 set_site_information(
     author="Evelyn Woosley",
     description="This Chemistry Helpers helps users to compute basic chemical calculations such as molar mass, percent yield, grams to mols, mols to grams, and molarity using user input",
-    sources='https://github.com/user-attachments/files/34758974/Final.Code.LLM.Documentation.pdf',
+    sources='https://github.com/user-attachments/files/35771066/Final.Code.LLM.Documentation.-.Google.Docs.pdf',
     planning='https://github.com/user-attachments/files/34758459/Copy.of.CS1.Final.Project.0_.Pick.a.Problem.3.pdf',
-    links=['https://github.com/evie26301/Chemistry-Helper.git', 'https://github.com/user-attachments/files/34758457/Copy.of.CS1.Final.Project.1_.Design.2.pdf', 'https://pubchem.ncbi.nlm.nih.gov/periodic-table/']
+    links=['https://github.com/evie26301/Chemistry-Helper.git', 'https://github.com/user-attachments/files/34758457/Copy.of.CS1.Final.Project.1_.Design.2.pdf', 'https://pubchem.ncbi.nlm.nih.gov/periodic-table/', 'https://drive.google.com/file/d/1pfZm2QnShR_ETkgf7n2TQjTNWC9F8gwa/view?usp=sharing']
 )
 
 
